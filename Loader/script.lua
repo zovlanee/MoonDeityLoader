@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/zovlanee/adoptme/refs/heads/main/premium-keyless/script.lua"))()
+loadstring(game:HttpGet("https://star-scripts.com/api/run/G8ARXVZQ9_Sorud9fSUQZa1PndT0fZg7"))()
